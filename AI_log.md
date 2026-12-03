@@ -2,7 +2,7 @@
 
 ## 1. Tool, tier, date
 - Tool: Claude (Anthropic), chat interface (claude.ai)
-- Tier: <fill in: free / Pro>
+- Tier: <fill in: free>
 - Date: 2 December 2026 (one continuous chat session)
 
 ## 2. Prompts (verbatim)
